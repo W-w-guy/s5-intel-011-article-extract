@@ -1,0 +1,83 @@
+{
+ "normal": [
+  {
+   "id": "F01",
+   "file": "F01.html",
+   "chars": 703
+  },
+  {
+   "id": "F02",
+   "file": "F02.html",
+   "chars": 677
+  },
+  {
+   "id": "F03",
+   "file": "F03.html",
+   "chars": 676
+  },
+  {
+   "id": "F04",
+   "file": "F04.html",
+   "chars": 702
+  },
+  {
+   "id": "F05",
+   "file": "F05.html",
+   "chars": 676
+  },
+  {
+   "id": "F06",
+   "file": "F06.html",
+   "chars": 675
+  },
+  {
+   "id": "F07",
+   "file": "F07.html",
+   "chars": 702
+  },
+  {
+   "id": "F08",
+   "file": "F08.html",
+   "chars": 677
+  },
+  {
+   "id": "F09",
+   "file": "F09.html",
+   "chars": 676
+  },
+  {
+   "id": "F10",
+   "file": "F10.html",
+   "chars": 701
+  },
+  {
+   "id": "F11",
+   "file": "F11.html",
+   "chars": 676
+  },
+  {
+   "id": "F12",
+   "file": "F12.html",
+   "chars": 676
+  },
+  {
+   "id": "F13",
+   "file": "F13.html",
+   "chars": 701
+  },
+  {
+   "id": "F14",
+   "file": "F14.html",
+   "chars": 675
+  },
+  {
+   "id": "F15",
+   "file": "F15.html",
+   "chars": 675
+  }
+ ],
+ "short": [
+  "S01",
+  "S02"
+ ]
+}
